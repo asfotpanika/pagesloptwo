@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>4K Store</title>
+<meta name="claude:search" content="Recreación de la tienda online argentina 4K Store (año 2000-2001) con menú lateral azul, botones redondeados, combos y productos con marcos circulares, banner de IBM y aviso del plugin Flash. Estilo web retro de principios de los 2000.">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--side:#6699cc;--ink:#000;--bg:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Verdana,Arial,Helvetica,sans-serif}
+.wrap{width:800px;max-width:100%;overflow-x:auto}
+.top{height:70px;border:1px solid #bbb;border-top:0;background:#fff;width:798px}
+.main{display:flex;width:800px}
+.side{width:155px;background:linear-gradient(90deg,var(--side) 140px,#fafafa 140px);padding-top:4px;min-height:830px;position:relative}
+.side a{display:block;width:133px;height:25px;margin:0 0 0 0;border:2px solid #000;border-radius:0 13px 13px 0;border-left:0;background:#6699cc;color:#fff;font:bold 12px/21px Verdana,Arial,sans-serif;padding-left:11px;text-decoration:none;margin-bottom:0}
+.side a i{font-style:italic}
+.side a small{font-size:10px;margin-left:6px}
+.side a.on{background:#ffcc00;color:#000}
+.lbl{display:block;width:133px;height:24px;background:#000;color:#fff;border-radius:0 12px 12px 0;font:bold 12px/24px Arial,sans-serif;padding-left:16px;margin-top:34px}
+.lbl.s{height:22px;font-size:11px;line-height:22px;margin-top:10px;padding-left:14px}
+.prod{width:84px;height:84px;border-radius:50%;margin:8px 0 8px 22px;position:relative;
+ background:radial-gradient(circle at 50% 45%,#ddd 0 48%,transparent 49%),radial-gradient(circle at 35% 30%,var(--c1),var(--c2) 70%);box-shadow:inset 0 0 0 3px rgba(255,255,255,.35)}
+.prod b{position:absolute;inset:0;display:grid;place-items:center;font:bold 11px Arial;color:#222}
+.broken{width:130px;height:100px;border:1px solid #6699cc;background:#6699cc;margin:2px 0 0 0;font:13px "Times New Roman",serif;color:#00e;padding:2px}
+.broken span{text-decoration:underline}
+.content{padding:5px 0 0 20px;width:645px}
+.row{display:flex;justify-content:space-between;align-items:flex-start;width:600px}
+.ph{width:360px;height:46px;border:1px solid #bbb;margin-top:2px}
+.ibm{width:120px;height:50px;border:1px solid #000;text-align:center;font:bold 11px Arial;padding-top:3px}
+.ibm em{display:block;font:bold 24px/22px "Arial Black",Arial;letter-spacing:1px;color:#1f70c1;margin-top:5px;background:repeating-linear-gradient(0deg,#1f70c1 0 2px,#fff 2px 3px);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.flash{width:600px;height:590px;margin-top:8px;background:linear-gradient(#ff3a3f,#ffa030);display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-family:Arial,sans-serif;text-align:center}
+.flash h2{font-size:30px;margin:0 0 30px}
+.flash p{width:430px;font-size:15px;line-height:1.3;margin:0 0 25px;opacity:.9}
+.flash button{background:none;color:#fff;border:1px solid #fff;border-radius:20px;padding:10px 17px;font:bold 14px Arial;cursor:pointer}
+.plug{width:597px;height:27px;border:2px solid #000;margin:27px 0 0 0;display:flex;font:10px Arial;text-align:center;align-items:center;justify-content:center;background:#fff}
+.plug div{flex:1;line-height:1.1}
+.get{width:88px;height:28px;margin:-2px -2px 0 0;background:#223;color:#fc0;font:bold 11px/1 Arial;display:flex;align-items:center;justify-content:center;gap:3px;position:relative;top:1px}
+.get b{color:#fff;font-size:12px}
+.foot{font:11px/12px Arial,sans-serif;margin-top:22px;padding-bottom:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"></div>
+<div class="main">
+ <div class="side">
+  <a class="on" href="#tapa">Tapa</a>
+  <a href="#4kr"><i>4KR</i></a>
+  <a href="#info">Info <i>4kstore.com</i></a>
+  <a href="#ayuda">Ayuda</a>
+  <a href="#suscripcion">Suscripción</a>
+  <a href="#mp3">.MP3<small>(Actualizados)</small></a>
+  <a href="#et">E.T. en <i>Cual Es?</i></a>
+  <a href="#downloads">Downloads</a>
+  <a href="#legales">Legales</a>
+  <span class="lbl">Combos</span>
+  <div class="prod" style="--c1:#3a3aa8;--c2:#0a0a60"><b>Combo</b></div>
+  <span class="lbl s">Productos</span>
+  <div class="broken"><span>Cd Datafull</span></div>
+  <div class="prod" style="--c1:#c020b0;--c2:#601060"><b>Remera</b></div>
+  <div class="prod" style="--c1:#b020b0;--c2:#501050"><b>Remera</b></div>
+  <div class="prod" style="--c1:#3a3aa8;--c2:#0a0a60"><b>Remera</b></div>
+ </div>
+ <div class="content">
+  <div class="row"><div class="ph"></div><div class="ibm">Hacé click aquí<em>IBM</em></div></div>
+  <div class="flash">
+   <h2>Algo salió mal :(</h2>
+   <p>Ruffle no puede analizar el archivo solicitado. La razón más probable es que no es un archivo SWF válido.</p>
+   <button type="button">Ver los detalles del error</button>
+  </div>
+  <div class="plug"><div>Para ver correctamente el site tiene que tener instalado el Plug-in de Macromedia Flash. Haga click en la imagen que está aquí a la derecha para bajarlo.</div><div class="get" style="flex:none"><b>GET</b>FLASH</div></div>
+  <div class="foot">© 2000 4KStore.com<br>4K Store, su respectivo logo y la figura del Castor (K), son marcas registradas de Cuatro Cabezas S.A.<br>Todos los derechos reservados<br>Prohibida su reproducción total o parcial sin la autorización de 4KStore.com</div>
+ </div>
+</div>
+</div>
+</body>
+</html>
